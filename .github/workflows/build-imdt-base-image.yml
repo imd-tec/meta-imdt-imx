@@ -28,5 +28,6 @@ jobs:
       kas-config: ${{ matrix.kas-config }}
       machine: 'imx8mp-imdt-pico'
       artifact-name: ${{ matrix.artifact-name }}
+      kas-container-image: 'ghcr.io/siemens/kas/kas:4.7'
     secrets:
       SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
