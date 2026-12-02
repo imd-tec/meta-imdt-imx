@@ -4,8 +4,8 @@
 
 SUMMARY = "U-Boot bootloader provided and supported by IMD Technologies"
 
-SRC_URI = "git://github.com/imd-tec/uboot-imdt.git;protocol=https;branch=imdt-v2024.04"
-SRCREV = "20862d4fe4e5221ed5a52af86b4712ddd190baf8"
+SRC_URI = "git://github.com/imd-tec/uboot-imdt.git;protocol=https;branch=fix-s25hs-macronix-fixups"
+SRCREV = "fbb9b5475e6079f93a6abe76d086dd553cac5c8e"
 
 DEPENDS += "u-boot-tools-native"
 
